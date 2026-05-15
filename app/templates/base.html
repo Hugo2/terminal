@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Alunos</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Sistema Flask</h1>
+
+        <nav>
+
+            <a href="{{ url_for('home') }}">
+                Home
+            </a>
+
+            <a href="{{ url_for('cadastro') }}">
+                Cadastro
+            </a>
+
+            <a href="{{ url_for('alunos') }}">
+                Alunos
+            </a>
+
+        </nav>
+
+    </header>
+
+    <hr>
+
+    {% block content %}
+    {% endblock %}
+
+    <hr>
+
+    <footer>
+        <p>SENAI - Desenvolvimento de Sistemas</p>
+    </footer>
+
+</body>
+</html>
